@@ -1,0 +1,9 @@
+{
+  "short_name": "RM System",
+  "name": "Rick and Morty Management System - UCAB",
+  "icons": [],
+  "start_url": "./index.html",
+  "background_color": "#080c14",
+  "theme_color": "#00ff9d",
+  "display": "standalone"
+}
